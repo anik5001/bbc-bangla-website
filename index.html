@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BBC-Bangla</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+  <header class="bg-red-600">
+    <section class=" p-5 max-w-6xl mx-auto">
+      <img class="invert" src="./assets/logo.svg" alt="">
+    </section>
+
+  </header>
+  <section class=" max-w-6xl mx-auto">
+    <ul id="categoryContainer" class="flex flex-wrap gap-3 p-2">
+
+    </ul>
+  </section>
+
+  <main class=" max-w-7xl mx-auto p-5 sm:grid flex flex-col-reverse md:grid-cols-4 gap-4">
+    <section id="newsContainer" class="grid md:grid-cols-3 gap-5 md:col-span-3 ">
+      <div class="flex justify-center items-center">
+        <span class="loading loading-spinner text-error "></span>
+      </div>
+    </section>
+
+
+    <section class="border border-gray-200 rounded-sm">
+      <h1 class="text-2xl font-medium bg-red-600 text-white text-center p-3 overflow-hidden m-1 rounded-sm">Bookmarks
+      </h1>
+      <div id="bookmarkContainer">
+
+      </div>
+    </section>
+
+    <!-- Open the modal using ID.showModal() method -->
+    <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+    <dialog id="modal" class="modal modal-bottom sm:modal-middle">
+      <div class="modal-box">
+        <div id="modal-container"></div>
+
+        <div class="modal-action">
+          <form method="dialog">
+            <!-- if there is a button in form, it will close the modal -->
+            <button class="btn">Close</button>
+          </form>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
